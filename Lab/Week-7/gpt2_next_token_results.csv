@@ -1,0 +1,7 @@
+﻿Prompt,Temperature,Rank,Token ID,Candidate Token,Raw Logit,Scaled Logit,Probability (%)
+Artificial Intelligence is,1.0,1,257,' a',-103.8889,-103.8889,14.14
+Artificial Intelligence is,1.0,2,262,' the',-104.7935,-104.7935,5.72
+Artificial Intelligence is,1.0,3,407,' not',-105.1132,-105.1132,4.16
+Artificial Intelligence is,1.0,4,281,' an',-105.2213,-105.2213,3.73
+Artificial Intelligence is,1.0,5,530,' one',-105.7811,-105.7811,2.13
+Artificial Intelligence is,1.0,6,783,' now',-105.8311,-105.8311,2.03
